@@ -1,0 +1,151 @@
+shipping:
+  jp_domestic_default_jpy: 660
+  lotpost_forwarding_jpy: 650
+  free_shipping_shops:
+    - amazon
+    - rakuten-books
+  free_shipping_threshold_jpy:
+    pokemoncenter-online: 6000
+    yodobashi: 0
+    edion-netshop: 3300
+    amiami: 0
+    geo-online: 0
+
+ev:
+  default_rip_ratio: 0.68
+  realization_rate: 0.775
+  realization_range: [0.75, 0.80]
+  strong_buy_net_ev_jpy: 1500
+  worth_entering_net_ev_jpy: 300
+  worth_entering_sealed_net_jpy: 2000
+  min_minutes_before_deadline: 30
+
+cache:
+  price_ttl_hours: 6
+
+filters:
+  in_store_exclude_keywords:
+    - "店舗受取"
+    - "店頭受取"
+    - "店頭受け取り"
+    - "店頭で購入"
+    - "店頭販売"
+    - "店頭抽選"
+    - "店頭QR"
+    - "来店"
+    - "店舗限定"
+    - "店舗抽選"
+    - "各店舗"
+    - "引き換え"
+    - "お店へ行"
+    - "対象のお店"
+    - "店舗にて"
+    - "店頭で受け取る"
+    - "HMV店舗"
+    - "GEOアプリ店舗"
+
+  online_delivery_positive_keywords:
+    - "通販完結"
+    - "通販"
+    - "配送"
+    - "発送"
+    - "郵送"
+    - "送料"
+    - "オンラインストア"
+    - "ネットショップ"
+    - "ネット通販"
+    - "BASE ショップ"
+    - "自宅配送"
+    - "宅配"
+
+  non_box_exclude_keywords:
+    - "プレミアムデッキセット"
+    - "スペシャルデッキセット"
+    - "スタートデッキ"
+    - "カードセット"
+    - "福袋"
+    - "ファイルセット"
+    - "コレクションファイル"
+    - "デッキビルド"
+    - "ジャンボカード"
+    - "プレイマット"
+    - "スリーブ"
+    - "デッキシールド"
+
+  no_shrink_keywords:
+    - "シュリンクなし"
+    - "シュリンク無し"
+    - "シュリンク剥がし"
+    - "シュリンクを剥がし"
+    - "シュリンクカット"
+    - "ペリペリ剥がし"
+
+  with_shrink_keywords:
+    - "シュリンク付き"
+    - "シュリンク付"
+    - "シュリンクあり"
+
+tiers:
+  TIER_1_READY:
+    - "Amazon"
+    - "アマゾン"
+    - "あみあみ"
+    - "AmiAmi"
+    - "楽天ブックス"
+    - "ポケモンセンターオンライン"
+    - "ポケセンオンライン"
+  TIER_2_SUPPORTED:
+    - "ヨドバシ"
+    - "セブンネット"
+    - "7net"
+    - "GEOオンライン"
+    - "ゲオオンライン"
+    - "ヤマダウェブコム"
+    - "ビックカメラ.com"
+    - "ビックカメラドットコム"
+    - "ノジマオンライン"
+    - "HMV&BOOKS online"
+    - "イオンスタイルオンライン"
+    - "エディオンネットショップ"
+    - "イトーヨーカドーネット通販"
+
+shop_aliases:
+  amazon:
+    - "Amazon"
+    - "アマゾン"
+    - "Amazon.co.jp"
+  amiami:
+    - "あみあみ"
+    - "AmiAmi"
+  rakuten-books:
+    - "楽天ブックス"
+  pokemoncenter-online:
+    - "ポケモンセンターオンライン"
+    - "ポケセンオンライン"
+  yodobashi:
+    - "ヨドバシ・ドット・コム"
+    - "ヨドバシドットコム"
+    - "ヨドバシ"
+  7net:
+    - "セブンネット"
+    - "セブンネットショッピング"
+    - "7net"
+  geo-online:
+    - "GEOオンライン"
+    - "ゲオオンライン"
+    - "GEO オンラインストア"
+  aeonstyle-online:
+    - "イオンスタイルオンライン"
+  edion-netshop:
+    - "エディオンネットショップ"
+  itoyokado-net:
+    - "イトーヨーカドーネット通販"
+  yamada-webcom:
+    - "ヤマダウェブコム"
+  biccamera-com:
+    - "ビックカメラ.com"
+    - "ビックカメラドットコム"
+  nojima-online:
+    - "ノジマオンライン"
+  hmv-online:
+    - "HMV&BOOKS online"
