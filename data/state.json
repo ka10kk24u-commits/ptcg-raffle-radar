@@ -1,41 +1,41 @@
 {
-  "last_run_at": "2026-12-21T15:27:28.449994+00:00",
+  "last_run_at": "2026-12-21T23:02:22.296051+00:00",
   "notified_raffles": {},
   "price_cache": {
     "M6a": {
       "market_price_jpy": 17999,
       "price_source": "snkrdunk",
-      "min_listing_jpy": 17850,
+      "min_listing_jpy": 17999,
       "last_sold_jpy": 17999,
-      "fetched_at": "2026-12-21T15:27:33.628025+00:00"
+      "fetched_at": "2026-12-21T23:02:26.228136+00:00"
     },
     "M7": {
       "market_price_jpy": 5930,
       "price_source": "snkrdunk",
       "min_listing_jpy": 5930,
       "last_sold_jpy": 5930,
-      "fetched_at": "2026-12-21T15:27:36.573707+00:00"
+      "fetched_at": "2026-12-21T23:02:29.527634+00:00"
     },
     "M6": {
-      "market_price_jpy": 6800,
+      "market_price_jpy": 6890,
       "price_source": "snkrdunk",
-      "min_listing_jpy": 6888,
-      "last_sold_jpy": 6800,
-      "fetched_at": "2026-12-21T15:27:42.303930+00:00"
+      "min_listing_jpy": 6900,
+      "last_sold_jpy": 6890,
+      "fetched_at": "2026-12-21T23:02:33.986120+00:00"
     },
     "SV2a": {
-      "market_price_jpy": 44700,
+      "market_price_jpy": 44299,
       "price_source": "snkrdunk",
-      "min_listing_jpy": 44299,
-      "last_sold_jpy": 44700,
-      "fetched_at": "2026-12-21T15:27:53.638607+00:00"
+      "min_listing_jpy": 44199,
+      "last_sold_jpy": 44299,
+      "fetched_at": "2026-12-21T23:02:46.801311+00:00"
     },
     "M2": {
-      "market_price_jpy": 14000,
+      "market_price_jpy": 14100,
       "price_source": "snkrdunk",
-      "min_listing_jpy": 14000,
-      "last_sold_jpy": 14000,
-      "fetched_at": "2026-12-21T15:27:47.561506+00:00"
+      "min_listing_jpy": 14300,
+      "last_sold_jpy": 14100,
+      "fetched_at": "2026-12-21T23:02:40.182099+00:00"
     }
   }
 }
