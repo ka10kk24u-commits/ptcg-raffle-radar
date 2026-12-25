@@ -1,5 +1,5 @@
 {
-  "last_run_at": "2026-12-25T13:50:59.594965+00:00",
+  "last_run_at": "2026-12-25T19:51:02.894418+00:00",
   "notified_raffles": {},
   "price_cache": {
     "M6a": {
@@ -7,14 +7,14 @@
       "price_source": "snkrdunk",
       "min_listing_jpy": 17999,
       "last_sold_jpy": 18000,
-      "fetched_at": "2026-12-25T13:51:04.083390+00:00"
+      "fetched_at": "2026-12-25T19:51:06.651492+00:00"
     },
     "M7": {
       "market_price_jpy": 5830,
       "price_source": "snkrdunk",
-      "min_listing_jpy": 5840,
+      "min_listing_jpy": 5700,
       "last_sold_jpy": 5830,
-      "fetched_at": "2026-12-25T13:51:06.974189+00:00"
+      "fetched_at": "2026-12-25T19:51:09.355208+00:00"
     },
     "M6": {
       "market_price_jpy": 6744,
