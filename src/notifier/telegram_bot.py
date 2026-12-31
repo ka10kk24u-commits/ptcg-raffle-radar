@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import html
 import logging
+import re
 
 import requests
 
@@ -88,6 +89,17 @@ def format_telegram_message(ev: EVEvaluation) -> str:
     return "\n".join(lines)
 
 
+_BOT_TOKEN_RE = re.compile(r"bot\d+:[A-Za-z0-9_-]{8,}")
+
+
+def redact_bot_token(text: str, bot_token: str = "") -> str:
+    """Mask Telegram Bot tokens in log strings and exception messages."""
+    out = str(text or "")
+    if bot_token:
+        out = out.replace(bot_token, "***REDACTED***")
+    return _BOT_TOKEN_RE.sub("bot***REDACTED***", out)
+
+
 def send_telegram_message(bot_token: str, chat_id: str, text: str, timeout: int = 15) -> bool:
     """Send an HTML message via Telegram Bot API."""
     if not bot_token or not chat_id:
@@ -104,13 +116,17 @@ def send_telegram_message(bot_token: str, chat_id: str, text: str, timeout: int 
     try:
         resp = requests.post(url, json=payload, timeout=timeout)
         if resp.status_code != 200:
-            logger.error("Telegram API HTTP %s: %s", resp.status_code, resp.text[:300])
+            logger.error(
+                "Telegram API HTTP %s: %s",
+                resp.status_code,
+                redact_bot_token(resp.text[:300], bot_token),
+            )
             return False
         data = resp.json()
         if not data.get("ok"):
-            logger.error("Telegram API returned ok=false: %s", data)
+            logger.error("Telegram API returned ok=false: %s", redact_bot_token(str(data), bot_token))
             return False
         return True
     except requests.RequestException as exc:
-        logger.error("Failed to send Telegram message: %s", exc)
+        logger.error("Failed to send Telegram message: %s", redact_bot_token(str(exc), bot_token))
         return False

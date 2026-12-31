@@ -408,3 +408,23 @@ def test_html_parsers_and_offline_dry_run_preserves_state(tmp_path: Path) -> Non
     assert len(summary["simulated_messages"]) == 2
     # Dry-run must NOT mutate state.json
     assert load_state(dt_dir / "state.json") == initial_state
+
+
+def test_telegram_exception_log_redacts_bot_token(monkeypatch, caplog) -> None:
+    import requests as req_lib
+    from src.notifier.telegram_bot import redact_bot_token, send_telegram_message
+
+    fake_token = "123456789:ABCDEF_secret_token_999"
+
+    def boom(*args, **kwargs):
+        raise req_lib.ConnectionError(
+            f"HTTPSConnectionPool: Max retries exceeded with url: /bot{fake_token}/sendMessage"
+        )
+
+    monkeypatch.setattr(req_lib, "post", boom)
+    with caplog.at_level("ERROR"):
+        ok = send_telegram_message(fake_token, "99999", "hello")
+    assert ok is False
+    assert fake_token not in caplog.text
+    assert "***REDACTED***" in caplog.text
+    assert fake_token not in redact_bot_token(f"err bot{fake_token}/sendMessage")
